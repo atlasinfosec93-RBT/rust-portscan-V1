@@ -52,5 +52,3 @@ sudo ./portscan 192.168.1.1 --open-only -o json
 MIT License
 
 ---
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
